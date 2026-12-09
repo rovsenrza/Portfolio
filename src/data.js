@@ -80,6 +80,8 @@ export const projects = [
   { name: "Çiğ Köfteci Semih Usta", type: "web", note: "Restaurant site with menu, cart and delivery", image: img("work/cigkofte-devices.webp"), center: true, href: "https://cigkoftecisemihusta.az" },
   { name: "Diamed", type: "web", note: "Group site for a pharma plant and medical centre", image: img("work/diamed-devices.webp"), center: true, href: "https://diamed.az" },
   { name: "Siso Travel", type: "web", note: "Tour search and booking", image: img("work/sisotravel-devices.webp"), center: true, href: "https://sisotravel.com" },
+  { name: "UniStalProm", type: "web", note: "Steel products supplier in Moscow, catalog site", image: img("work/ustal-devices.webp"), center: true, href: "https://u-stal.ru" },
+  { name: "China Rai", type: "web", note: "Sourcing and logistics from China", image: img("work/chinarai-devices.webp"), center: true, href: "https://china-rai.ru" },
   { name: "Galva Tech", type: "web", note: "Electroplating equipment and chemicals", image: img("work/galvatech-devices.webp"), center: true, href: "https://galva-tech.ru" },
   { name: "Astana Taxi", type: "web", note: "Car rental for taxi drivers in Astana", image: img("work/astanataxi-devices.webp"), center: true, href: "https://astanataxi.kz" },
   { name: "OV Cosmetology", type: "web", note: "Online cosmetology school", image: img("work/ovcosmetology-devices.webp"), center: true, href: "https://ovcosmetology.group" },
