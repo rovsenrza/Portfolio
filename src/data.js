@@ -20,14 +20,6 @@ export const skills = {
 // Mixed on purpose: iOS and web work side by side, strongest first.
 export const projects = [
   {
-    name: "Ru App Store",
-    type: "ios",
-    note: "SwiftUI storefront with its own API and admin panel",
-    image: img("work/ruappstore.webp"),
-    center: true,
-    href: "https://ruappstore.com",
-  },
-  {
     name: "RVD Cabinet",
     type: "web",
     note: "React + TypeScript customer dashboard",

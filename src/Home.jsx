@@ -128,8 +128,7 @@ function Home() {
               </p>
               <p data-reveal>
                 Most recently I worked at EPAM Systems on the MyGov app, helping move it to a modular architecture
-                and a shared Design System. On my own I built Ru App Store, a live iOS storefront with its own
-                backend. Web work taught me to sweat every pixel; iOS taught me to keep code clean and tested.
+                and a shared Design System. Web work taught me to sweat every pixel; iOS taught me to keep code clean and tested.
               </p>
               <div className="skills" data-reveal>
                 <div>
